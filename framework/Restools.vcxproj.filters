@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="framework">
+      <UniqueIdentifier>{3494AB7E-D674-570D-80CD-8798137477FB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data">
+      <UniqueIdentifier>{F36652E7-C999-5664-9554-6554561966A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\fonts">
+      <UniqueIdentifier>{9A327915-83DB-5806-AEDF-CF1CFBB072EA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\models">
+      <UniqueIdentifier>{573F8451-0DE6-5509-B5A9-CBA980744EAB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\motions">
+      <UniqueIdentifier>{EAFB8700-4F11-5F86-A5B7-C598FB9BF9AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\shaders">
+      <UniqueIdentifier>{E6AC2947-94EE-5533-B953-2E2984F486DB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\headers">
+      <UniqueIdentifier>{C2D90E3C-020D-540D-8DC5-78417677143D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers">
+      <UniqueIdentifier>{C699042D-8C9E-556D-9042-F51E4628D37C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\settings">
+      <UniqueIdentifier>{F8DF2E1E-3B35-5BB7-8B47-58EDA7727BBC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\tests">
+      <UniqueIdentifier>{5C3AE1B5-CEBB-53C5-8E7D-A0245E281AA4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\widgets">
+      <UniqueIdentifier>{D0C58082-E3AB-558B-A903-DFC8CB2B71FC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty">
+      <UniqueIdentifier>{188CD207-399D-53C9-8FD6-67F78C41FB03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui">
+      <UniqueIdentifier>{FF327FDA-913D-5942-9420-1D05F15DBA32}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\CMakeLists.txt" />
+    <None Include="..\LICENSES.md" />
+    <None Include="..\README.md" />
+    <None Include="..\build.ps1" />
+    <None Include="data\app.ico">
+      <Filter>framework\data</Filter>
+    </None>
+    <None Include="data\avatar.png">
+      <Filter>framework\data</Filter>
+    </None>
+    <None Include="data\fonts\Inter-OFL.txt">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\InterText400.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\InterText450.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\InterText500.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\InterText550.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\InterText600.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\InterText650.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\InterText700.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\models\m4long.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\mint.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\motions\dance.rezc">
+      <Filter>framework\data\motions</Filter>
+    </None>
+    <None Include="data\shaders\accent.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\paint.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\panels_ball.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\panels_offer.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\panels_pattern.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\panels_rarity.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\panels_sheet.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\panels_sparks.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\panels_weapon.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\rim.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_box.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_figure.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_floor.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_grade.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_motes.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_rain.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_rifle.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_sky.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\scene_snow.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\switch.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="settings\Project.props">
+      <Filter>framework\settings</Filter>
+    </None>
+    <None Include="tests\panels.play">
+      <Filter>framework\tests</Filter>
+    </None>
+    <None Include="tests\pictures.play">
+      <Filter>framework\tests</Filter>
+    </None>
+    <None Include="tests\preview.play">
+      <Filter>framework\tests</Filter>
+    </None>
+    <None Include="tests\reference.play">
+      <Filter>framework\tests</Filter>
+    </None>
+    <None Include="..\thirdparty\imgui\LICENSE.txt">
+      <Filter>thirdparty\imgui</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\app.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\menu.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\panels.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\scene.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\panels_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\scene_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\base.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\canvas.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\controls.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\effects.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\figure.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\gpu.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\grade.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\host.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\icons.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\kern.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\market.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\menu.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\overlay.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\pages.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\panels.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\popups.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\preview.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\profile.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\renderer.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\rifle.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\rows.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\scene.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\shape.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\skins.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\sky.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\space.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\stage.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\submenus.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\tiles.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\weapon.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\weather.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\layout.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\model.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\motion.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\panels.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\seen.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\sharp.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\silhouettes.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\skins.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\state.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\theme.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp">
+      <Filter>framework</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\canvas.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\effects.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\figure.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\gpu.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\grade.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\host.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\kern.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\market.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\overlay.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\pages.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\panels.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\preview.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\profile.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\rifle.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\scene.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\shape.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\skin_editor.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\stage.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\submenus.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\weapon.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\weather.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>framework</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\model.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\skins.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\theme.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\controls.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\picker.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\popups.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\rows.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\settings.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\tiles.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

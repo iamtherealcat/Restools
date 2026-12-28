@@ -1,0 +1,7 @@
+# the weapon column is pushed sideways while it is scrolled; the recording stands still for the first frames of its way back
+4842 cmd panel pull -0.97 -1
+4845 cmd panel pull 0
+4846 cmd panel pull -24.72 -1
+4850 cmd panel pull -24.72 .055
+# the time in the menu that the statistics of the popover show in the recording
+9870 cmd panel since 453.5

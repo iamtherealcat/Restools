@@ -1,0 +1,12 @@
+# The pictures of the README, 1200 x 750, without a window:
+#   Restools.exe --play framework/tests/pictures.play --out docs --frames 200,420,560,760 --size 1200x750 --nopointer
+0 cmd window 28.65 30.35
+0 move 5 5
+210 cmd mode 1
+225 move 1078 348
+228 down
+231 up
+240 move 5 5
+430 cmd mode 2
+570 cmd mode 0
+570 cmd theme 3

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4B3CAFE3-4AA5-55F9-8EE2-6C9942AEE1E7}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Restools</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Restools</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="..\CMakeLists.txt" />
+    <None Include="..\LICENSES.md" />
+    <None Include="..\README.md" />
+    <None Include="..\build.ps1" />
+    <None Include="data\app.ico" />
+    <None Include="data\avatar.png" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\InterText400.ttf" />
+    <None Include="data\fonts\InterText450.ttf" />
+    <None Include="data\fonts\InterText500.ttf" />
+    <None Include="data\fonts\InterText550.ttf" />
+    <None Include="data\fonts\InterText600.ttf" />
+    <None Include="data\fonts\InterText650.ttf" />
+    <None Include="data\fonts\InterText700.ttf" />
+    <None Include="data\models\m4long.rezm" />
+    <None Include="data\models\mint.rezm" />
+    <None Include="data\motions\dance.rezc" />
+    <None Include="data\shaders\accent.hlsl" />
+    <None Include="data\shaders\paint.hlsl" />
+    <None Include="data\shaders\panels_ball.hlsl" />
+    <None Include="data\shaders\panels_offer.hlsl" />
+    <None Include="data\shaders\panels_pattern.hlsl" />
+    <None Include="data\shaders\panels_rarity.hlsl" />
+    <None Include="data\shaders\panels_sheet.hlsl" />
+    <None Include="data\shaders\panels_sparks.hlsl" />
+    <None Include="data\shaders\panels_weapon.hlsl" />
+    <None Include="data\shaders\rim.hlsl" />
+    <None Include="data\shaders\scene_box.hlsl" />
+    <None Include="data\shaders\scene_figure.hlsl" />
+    <None Include="data\shaders\scene_floor.hlsl" />
+    <None Include="data\shaders\scene_grade.hlsl" />
+    <None Include="data\shaders\scene_motes.hlsl" />
+    <None Include="data\shaders\scene_rain.hlsl" />
+    <None Include="data\shaders\scene_rifle.hlsl" />
+    <None Include="data\shaders\scene_sky.hlsl" />
+    <None Include="data\shaders\scene_snow.hlsl" />
+    <None Include="data\shaders\switch.hlsl" />
+    <None Include="settings\Project.props" />
+    <None Include="tests\panels.play" />
+    <None Include="tests\pictures.play" />
+    <None Include="tests\preview.play" />
+    <None Include="tests\reference.play" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\app.rc" />
+    <ResourceCompile Include="data\menu.rc" />
+    <ResourceCompile Include="data\panels.rc" />
+    <ResourceCompile Include="data\scene.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h" />
+    <ClInclude Include="data\panels_ids.h" />
+    <ClInclude Include="data\scene_ids.h" />
+    <ClInclude Include="headers\base.hpp" />
+    <ClInclude Include="headers\canvas.hpp" />
+    <ClInclude Include="headers\controls.hpp" />
+    <ClInclude Include="headers\effects.hpp" />
+    <ClInclude Include="headers\figure.hpp" />
+    <ClInclude Include="headers\gpu.hpp" />
+    <ClInclude Include="headers\grade.hpp" />
+    <ClInclude Include="headers\host.hpp" />
+    <ClInclude Include="headers\icons.hpp" />
+    <ClInclude Include="headers\kern.hpp" />
+    <ClInclude Include="headers\market.hpp" />
+    <ClInclude Include="headers\menu.hpp" />
+    <ClInclude Include="headers\overlay.hpp" />
+    <ClInclude Include="headers\pages.hpp" />
+    <ClInclude Include="headers\panels.hpp" />
+    <ClInclude Include="headers\popups.hpp" />
+    <ClInclude Include="headers\preview.hpp" />
+    <ClInclude Include="headers\profile.hpp" />
+    <ClInclude Include="headers\renderer.hpp" />
+    <ClInclude Include="headers\rifle.hpp" />
+    <ClInclude Include="headers\rows.hpp" />
+    <ClInclude Include="headers\scene.hpp" />
+    <ClInclude Include="headers\shape.hpp" />
+    <ClInclude Include="headers\skins.hpp" />
+    <ClInclude Include="headers\sky.hpp" />
+    <ClInclude Include="headers\space.hpp" />
+    <ClInclude Include="headers\stage.hpp" />
+    <ClInclude Include="headers\submenus.hpp" />
+    <ClInclude Include="headers\tiles.hpp" />
+    <ClInclude Include="headers\weapon.hpp" />
+    <ClInclude Include="headers\weather.hpp" />
+    <ClInclude Include="settings\layout.hpp" />
+    <ClInclude Include="settings\model.hpp" />
+    <ClInclude Include="settings\motion.hpp" />
+    <ClInclude Include="settings\panels.hpp" />
+    <ClInclude Include="settings\seen.hpp" />
+    <ClInclude Include="settings\sharp.hpp" />
+    <ClInclude Include="settings\silhouettes.hpp" />
+    <ClInclude Include="settings\skins.hpp" />
+    <ClInclude Include="settings\state.hpp" />
+    <ClInclude Include="settings\theme.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\canvas.cpp" />
+    <ClCompile Include="helpers\effects.cpp" />
+    <ClCompile Include="helpers\figure.cpp" />
+    <ClCompile Include="helpers\gpu.cpp" />
+    <ClCompile Include="helpers\grade.cpp" />
+    <ClCompile Include="helpers\host.cpp" />
+    <ClCompile Include="helpers\kern.cpp" />
+    <ClCompile Include="helpers\market.cpp" />
+    <ClCompile Include="helpers\overlay.cpp" />
+    <ClCompile Include="helpers\pages.cpp" />
+    <ClCompile Include="helpers\panels.cpp" />
+    <ClCompile Include="helpers\preview.cpp" />
+    <ClCompile Include="helpers\profile.cpp" />
+    <ClCompile Include="helpers\rifle.cpp" />
+    <ClCompile Include="helpers\scene.cpp" />
+    <ClCompile Include="helpers\shape.cpp" />
+    <ClCompile Include="helpers\skin_editor.cpp" />
+    <ClCompile Include="helpers\stage.cpp" />
+    <ClCompile Include="helpers\submenus.cpp" />
+    <ClCompile Include="helpers\weapon.cpp" />
+    <ClCompile Include="helpers\weather.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="settings\model.cpp" />
+    <ClCompile Include="settings\skins.cpp" />
+    <ClCompile Include="settings\theme.cpp" />
+    <ClCompile Include="widgets\controls.cpp" />
+    <ClCompile Include="widgets\picker.cpp" />
+    <ClCompile Include="widgets\popups.cpp" />
+    <ClCompile Include="widgets\rows.cpp" />
+    <ClCompile Include="widgets\settings.cpp" />
+    <ClCompile Include="widgets\tiles.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
