@@ -1,5 +1,7 @@
 # Restools
 
+[**Watch the showcase on Streamable**](https://streamable.com/da8v2t)
+
 ![Restools interface on the Code Engine background](docs/preview.jpg)
 
 Rotate the character, compare overlays, then switch to a weapon or a landscape in the same 3D viewport. The eight pages use local sample data. Settings last until you close the window.
