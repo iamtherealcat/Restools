@@ -19,7 +19,7 @@ BEGIN
             VALUE "FileDescription", "Restools, a menu interface with sample data"
             VALUE "FileVersion", "1.0"
             VALUE "InternalName", "Restools"
-            VALUE "LegalCopyright", "Design by Rezdesign, code by Code Engine"
+            VALUE "LegalCopyright", "Code by Code Engine. Original design rights remain with their owner."
             VALUE "OriginalFilename", "Restools.exe"
             VALUE "ProductName", "Restools"
             VALUE "ProductVersion", "1.0"

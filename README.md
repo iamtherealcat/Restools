@@ -41,4 +41,4 @@ See the [page model](framework/settings/model.cpp), [preview](framework/helpers/
 
 ## Credits
 
-Original interface design by **Rezdesign**. Independent UI recreation by **Code Engine**. This project is unaffiliated with Valve or Rezdesign. See [third-party licenses](LICENSES.md).
+C++ implementation by **Code Engine**. This project is unaffiliated with Valve. See [third-party licenses](LICENSES.md).
